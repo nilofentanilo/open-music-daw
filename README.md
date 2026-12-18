@@ -1,10 +1,8 @@
-# open-music-daw
-Open-source music production platform for everyone, from recycled PCs to professional devices
 Open Music DAW
 
 Music production without barriers.
 
-Open Music DAW is an ambitious open-source project to create a professional, modular and cross-platform music production environment.
+An open-source project to create a professional, modular and cross-platform music production environment.
 
 Our mission
 
